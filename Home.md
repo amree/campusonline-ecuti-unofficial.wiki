@@ -25,6 +25,14 @@
 |   |-- Cuti yang Diambil
 |   `-- Award Wang Tunai
 `-- Staf Bercuti
+
+.
+|-- Permohonan
+|-- Pengesahan
+|-- Senarai
+|   |-- Cuti yang Diambil
+|   `-- Award Wang Tunai
+`-- Staf Bercuti
 ```
 
 ## Percubaan Manual
